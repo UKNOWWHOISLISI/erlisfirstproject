@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elite Estates | Modern Rentals</title>
+    <meta
+      name="description"
+      content="Discover beautiful buildings and villas for rent with premium comfort, elegant interiors, and smooth service."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <a class="brand" href="#">Elite Estates</a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="#properties" data-i18n="navProperties">Properties</a>
+          <a href="#about" data-i18n="navAbout">About</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="sq">AL</button>
+          </div>
+        </div>
+      </nav>
+
+      <section class="hero-content">
+        <p class="eyebrow" data-i18n="eyebrow">Luxury living • smart rentals</p>
+        <h1 data-i18n="heroTitle">Find a stunning building or villa that feels like home.</h1>
+        <p class="hero-text" data-i18n="heroText">
+          We offer beautiful homes, premium villas, and modern buildings in the most desirable areas.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#properties" data-i18n="ctaPrimary">View properties</a>
+          <a class="btn btn-secondary" href="#contact" data-i18n="ctaSecondary">Book a tour</a>
+        </div>
+        <div class="hero-badges">
+          <span data-i18n="badgeOne">Fast reply</span>
+          <span data-i18n="badgeTwo">Flexible visits</span>
+          <span data-i18n="badgeThree">Premium locations</span>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section" id="properties">
+        <div class="section-head">
+          <p class="section-label" data-i18n="sectionLabel">Featured homes</p>
+          <h2 data-i18n="sectionTitle">Handpicked villas and buildings for modern living.</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="property-card">
+            <img
+              src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=900&q=80"
+              alt="Luxury villa with pool"
+            />
+            <div class="card-body">
+              <h3 data-i18n="cardOneTitle">Skyline Villa</h3>
+              <p data-i18n="cardOneText">A bright villa with panoramic views, modern design, and quiet surroundings.</p>
+              <a href="#contact" data-i18n="cardLink">Ask for details</a>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <img
+              src="https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80"
+              alt="Contemporary apartment building"
+            />
+            <div class="card-body">
+              <h3 data-i18n="cardTwoTitle">Harbor Residence</h3>
+              <p data-i18n="cardTwoText">Stylish apartments inside a premium building near cafes, parks, and transit.</p>
+              <a href="#contact" data-i18n="cardLinkTwo">Book a visit</a>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <img
+              src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80"
+              alt="Elegant modern home"
+            />
+            <div class="card-body">
+              <h3 data-i18n="cardThreeTitle">Garden House</h3>
+              <p data-i18n="cardThreeText">A serene retreat with a private garden, cozy interiors, and premium finishes.</p>
+              <a href="#contact" data-i18n="cardLinkThree">Reserve now</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="about-copy">
+          <p class="section-label" data-i18n="aboutLabel">Why choose us</p>
+          <h2 data-i18n="aboutTitle">Smooth service, beautiful spaces, and real comfort.</h2>
+          <p data-i18n="aboutText">
+            From the first message to the final move-in, we make renting simple, transparent, and exciting.
+          </p>
+        </div>
+        <div class="stats">
+          <div>
+            <strong>120+</strong>
+            <span data-i18n="statOne">Happy clients</span>
+          </div>
+          <div>
+            <strong>25</strong>
+            <span data-i18n="statTwo">Premium locations</span>
+          </div>
+          <div>
+            <strong>4.9/5</strong>
+            <span data-i18n="statThree">Average rating</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-card">
+          <p class="section-label" data-i18n="contactLabel">Ready to move?</p>
+          <h2 data-i18n="contactTitle">Let’s find the right place for you.</h2>
+          <p data-i18n="contactText">Call us, visit us, or request a private tour today.</p>
+          <a class="btn btn-primary" href="mailto:hello@eliteestates.com" data-i18n="contactButton">Contact us</a>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const translations = {
+        en: {
+          navProperties: "Properties",
+          navAbout: "About",
+          navContact: "Contact",
+          eyebrow: "Luxury living • smart rentals",
+          heroTitle: "Find a stunning building or villa that feels like home.",
+          heroText: "We offer beautiful homes, premium villas, and modern buildings in the most desirable areas.",
+          ctaPrimary: "View properties",
+          ctaSecondary: "Book a tour",
+          badgeOne: "Fast reply",
+          badgeTwo: "Flexible visits",
+          badgeThree: "Premium locations",
+          sectionLabel: "Featured homes",
+          sectionTitle: "Handpicked villas and buildings for modern living.",
+          cardOneTitle: "Skyline Villa",
+          cardOneText: "A bright villa with panoramic views, modern design, and quiet surroundings.",
+          cardLink: "Ask for details",
+          cardTwoTitle: "Harbor Residence",
+          cardTwoText: "Stylish apartments inside a premium building near cafes, parks, and transit.",
+          cardLinkTwo: "Book a visit",
+          cardThreeTitle: "Garden House",
+          cardThreeText: "A serene retreat with a private garden, cozy interiors, and premium finishes.",
+          cardLinkThree: "Reserve now",
+          aboutLabel: "Why choose us",
+          aboutTitle: "Smooth service, beautiful spaces, and real comfort.",
+          aboutText: "From the first message to the final move-in, we make renting simple, transparent, and exciting.",
+          statOne: "Happy clients",
+          statTwo: "Premium locations",
+          statThree: "Average rating",
+          contactLabel: "Ready to move?",
+          contactTitle: "Let’s find the right place for you.",
+          contactText: "Call us, visit us, or request a private tour today.",
+          contactButton: "Contact us"
+        },
+        sq: {
+          navProperties: "Pronat",
+          navAbout: "Rreth",
+          navContact: "Kontakt",
+          eyebrow: "Jetë luksoze • qira inteligjente",
+          heroTitle: "Gjej një ndërtesë apo vilë të bukur që të ndjehet si shtëpia jote.",
+          heroText: "Ne ofrojmë shtëpi të bukura, vila premium dhe ndërtesa moderne në zonat më të dëshiruara.",
+          ctaPrimary: "Shiko pronat",
+          ctaSecondary: "Rezervo një vizitë",
+          badgeOne: "Përgjigje e shpejtë",
+          badgeTwo: "Vizita fleksibël",
+          badgeThree: "Vendndodhje premium",
+          sectionLabel: "Shtëpitë e zgjedhura",
+          sectionTitle: "Villa dhe ndërtesa të zgjedhura për jetesë moderne.",
+          cardOneTitle: "Villa Skyline",
+          cardOneText: "Një vilë e ndritshme me pamje panoramike, dizajn modern dhe mjedis të qetë.",
+          cardLink: "Pyet për detaje",
+          cardTwoTitle: "Residence Harbor",
+          cardTwoText: "Apartamente elegante brenda një ndërtese premium pranë kafeneve, parqeve dhe transportit.",
+          cardLinkTwo: "Rezervo vizitë",
+          cardThreeTitle: "Shtëpia e Kopshtit",
+          cardThreeText: "Një strehim i qetë me kopsht privat, interier të butë dhe përfundime premium.",
+          cardLinkThree: "Rezervo tani",
+          aboutLabel: "Pse ne",
+          aboutTitle: "Shërbim i qetë, hapësira të bukura dhe komoditet i vërtetë.",
+          aboutText: "Që nga mesazhi i parë deri te transferimi i fundit, e bëjmë qiradhënien të thjeshtë, transparente dhe emocionuese.",
+          statOne: "Klientë të lumtur",
+          statTwo: "Vendndodhje premium",
+          statThree: "Vlerësim mesatar",
+          contactLabel: "Gati për të lëvizur?",
+          contactTitle: "Le të gjejmë vendin e duhur për ty.",
+          contactText: "Na telefononi, na vizitoni, ose kërkoni një tur privat sot.",
+          contactButton: "Na kontaktoni"
+        }
+      };
+
+      const menuToggle = document.querySelector('.menu-toggle');
+      const navLinks = document.getElementById('navLinks');
+      const langButtons = document.querySelectorAll('.lang-btn');
+      const elements = document.querySelectorAll('[data-i18n]');
+
+      menuToggle.addEventListener('click', () => {
+        const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!expanded));
+        navLinks.classList.toggle('open');
+      });
+
+      const setLanguage = (lang) => {
+        const dict = translations[lang] || translations.en;
+        elements.forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key]) {
+            el.textContent = dict[key];
+          }
+        });
+        langButtons.forEach((btn) => btn.classList.toggle('active', btn.dataset.lang === lang));
+        document.documentElement.lang = lang;
+      };
+
+      langButtons.forEach((btn) => {
+        btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+      });
+
+      setLanguage('en');
+    </script>
+  </body>
+</html>
+
+
